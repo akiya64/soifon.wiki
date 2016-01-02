@@ -1,2 +1,2 @@
 Sample.1 
-![WordPress Template:php](wiki/images/wp_php_scr.png)
+![WordPress Template:php](https://raw.githubusercontent.com/wiki/akiya64/soifon/images/wp_php_scr.png)
